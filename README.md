@@ -65,9 +65,10 @@ Configure your MCP client using [`plugin/mcp_config.example.json`](plugin/mcp_co
 
 *(Optional)* For official RoboDK authoring skills (`robodk-api`, `robodk-addin`, `robodk-post-processor-builder`, etc.), clone [`RoboDK/RoboDK-Agent-Skills`](https://github.com/RoboDK/RoboDK-Agent-Skills) alongside the plugin.
 
-### 2. Install the RoboDK Add-in (optional)
+### 2. Install the RoboDK Add-in (Official `.rdkp` Package or Manual)
 
-Copy `addin/com.robodk.app.antigravity` into `C:\RoboDK\Addins\com.robodk.app.antigravity`, restart RoboDK, and enable **Antigravity Copilot** from **Tools → Add-ins**. Requires `agy` CLI installed and authenticated.
+- **1-Click Official `.rdkp` Package:** Download `com.robodk.app.antigravity-v1.1.0.rdkp` from [GitHub Releases](https://github.com/Mr-Span/robodk-antigravity-copilot/releases) (or the primary repo [`Mr-Span/robodk-mcp-gemini`](https://github.com/Mr-Span/robodk-mcp-gemini)) and drag-and-drop it into RoboDK (**Tools → Add-in Manager → Load Add-in**).
+- **Manual Dev Install:** Copy `addin/com.robodk.app.antigravity` into `C:\RoboDK\Addins\com.robodk.app.antigravity`, restart RoboDK, and enable **Antigravity Copilot** from **Tools → Add-ins**. Requires `agy` CLI installed and authenticated.
 
 ### 3. Run Tests
 
