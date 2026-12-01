@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "robodk-mcp": {
+      "command": "<PATH_TO_REPO>\\mcp_server\\.venv\\Scripts\\python.exe",
+      "args": [
+        "<PATH_TO_REPO>\\mcp_server\\server.py"
+      ],
+      "env": {
+        "ROBODK_ALLOW_REAL_ROBOT": "false"
+      }
+    }
+  }
+}

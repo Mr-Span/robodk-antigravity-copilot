@@ -1,0 +1,15 @@
+{
+  "name": "robodk",
+  "displayName": "RoboDK Copilot",
+  "version": "0.1.0",
+  "description": "Local FastMCP server and native PySide6 RoboDK Add-in for AI-assisted robot cell building, simulation, kinematics, and offline programming.",
+  "suggestedPrompts": [
+    "Inspect the active RoboDK station tree and summarize robots, frames, and tools",
+    "Search the RoboDK online library for a 6-DOF collaborative robot with >= 10 kg payload and load it",
+    "Build a Pick & Place program using native Attach/Detach simulation events"
+  ],
+  "author": {
+    "name": "Claudiu Span (Mr-Span)"
+  },
+  "repository": "https://github.com/Mr-Span/robodk-antigravity-copilot"
+}

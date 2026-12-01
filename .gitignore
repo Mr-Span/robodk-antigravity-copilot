@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local caches, logs, and temporary RoboDK station outputs
+*.log
+*.rdk
+*.rdkp
+*.robodk-scene.json
+.DS_Store
+Thumbs.db
